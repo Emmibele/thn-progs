@@ -7,13 +7,13 @@ def f1():
     x = 3
 
     def f3(a, x):
-      print x
+      print(x)
       x = 3.14
 
     f3(x, a)
 
   f2(x)
-  print a
-  print x
+  print(a)
+  print(x)
 
 f1()
