@@ -1,5 +1,5 @@
 
-# 4.1  Closures in Javascript
+# 4.1 Closures in Javascript
 
 Untersuchen Sie das Programm **Javascript/a4_1.js**.
 
