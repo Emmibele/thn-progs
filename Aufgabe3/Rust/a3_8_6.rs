@@ -4,5 +4,5 @@ fn main() {
   let x = 5;
   y = &x;
 
-  print!("x = {}", x);
+  print!("x = {}", y);
 }
