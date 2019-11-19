@@ -36,3 +36,7 @@ Implementieren Sie jeweis ein eigenes Beispielprogramm in C++
 und Rust, welches Promises und Futures verwendet. Erklären Sie,
 was Ihr Programm tut. Vergleichen Sie es mit einer Javascript
 Implementerung.
+
+# 7.4 Rekursion
+
+Implementieren Sie eine rest-rekursive Berechnung der Fakultätsfunktion (n!) in Haskell.
