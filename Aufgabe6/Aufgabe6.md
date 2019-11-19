@@ -34,7 +34,7 @@ in den Sprachen
 
 Vergleichen Sie die Implementierungen. Welche Unterschiede gibt es?
 
-Wie müssten Sie vorgehen, wenn Sie einen solchen Generator in C++ implementieren müssten?
+Wie müssten Sie vorgehen, wenn Sie einen solchen Iterator in C++ implementieren müssten?
 
 # 6.4 Rekursion
 
