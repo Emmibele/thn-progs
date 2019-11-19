@@ -1,7 +1,7 @@
 
 # 7.1 Promises in Javascript
 
-Die HTML5 fetch-API verpackt eine asynchrone HTTP Anfrage und liefer eine Promise zurück.
+Die HTML5 fetch-API verpackt eine asynchrone HTTP Anfrage und liefert eine Promise zurück.
 Ursprünglich wurde für asynchrone HTTP Anfragen die XMLHttpRequest-API verwendet. Schreiben
 Sie eine Funktion
 
