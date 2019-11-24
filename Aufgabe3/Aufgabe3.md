@@ -7,7 +7,7 @@ Untersuchen Sie das Programm **Python/a3_1.py**.
 * Geben Sie alle Namen und die Objekte, an die sie gebunden werden an, die im Programm verwendet werden.
 * Skizzieren Sie die Gültigkeitsbereiche aller im Programm verwendeten Namen.
 
-# 3.2 Pyton II
+# 3.2 Python II
 
 Untersuchen Sie das Programm **Python/a3_2.py**.
 

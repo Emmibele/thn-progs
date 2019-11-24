@@ -39,4 +39,4 @@ Implementerung.
 
 # 7.4 Rekursion
 
-Implementieren Sie eine rest-rekursive Berechnung der Fakultätsfunktion (n!) in Haskell.
+Implementieren Sie eine rest-rekursive Berechnung der Fakultätsfunktion n! in Haskell.
