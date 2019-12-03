@@ -21,7 +21,7 @@ Untersuchen Sie das Programm **CPP/a6_3.cpp**.
 * Kompilieren Sie das Programm. Erklären Sie genau was passiert.
 * Offensichtich gibt es mit dem Programm ein Problem. Geben Sie eine Lösung dafür an.
 
-# 6.3 Iteratoren
+# 6.4 Iteratoren
 
 Implementieren Sie einen Iterator bzw. Generator, der nur die ungeraden Zahlen innerhalb eines
 vom Benuter spezifizierten Intervalls \[a,b\] zurückliefert. Erstellen Sie eine Implementierung
@@ -36,30 +36,30 @@ Vergleichen Sie die Implementierungen. Welche Unterschiede gibt es?
 
 Wie müssten Sie vorgehen, wenn Sie einen solchen Iterator in C++ implementieren müssten?
 
-# 6.4 Rekursion
+# 6.5 Rekursion
 
 Implementieren Sie ein Programm in Haskell, welches die [Fibonacci](http://de.wikipedia.org/wiki/Fibonacci-Folge)-Zahl
 zu einer gegebenen Benutzereingabe ausrechnet und ausgibt. Ist die von Ihnen implementierte Variante rest-rekursiv?
 
 Geben Sie eine rest-rekursive Implementierung an.
 
-# 6.5 Generatoren
+# 6.6 Generatoren
 
 Implementieren Sie die Fibonacci-Folge als Generator in einer von Ihnen gewählten Programmiersprache. Geben
 Sie dazu ein vollständiges Beispielprogramm an.
 
-# 6.6 C++ Operatoren
+# 6.7 C++ Operatoren
 
 Untersuchen Sie das Programm **CPP/a6_6.cpp**.
 
 * Das Programm verwendet in Zeile 6 einen ungewöhnlichen Operator (-->). Geben Sie an, um
   welchen Operator es sich dabei handelt und erklären Sie genau, was dieser tut.
 
-# 6.7 C++ Operatoren II
+# 6.8 C++ Operatoren II
 
-Seit C++ gibt es den sogenannten *Spacheship-Operatpor* (<=>). Erklären Sie, wozu dieser gut ist.
+Seit C++ gibt es den sogenannten *Spaceship-Operatpor* (<=>). Erklären Sie, wozu dieser gut ist.
 
-# 6.8 Stack in C++
+# 6.9 Stack in C++
 
 Untersuchen Sie das Programm **CPP/a6_8.cpp**.
 

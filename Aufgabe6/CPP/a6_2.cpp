@@ -30,6 +30,9 @@ Foo fn2(Foo f) {
 int main(int argc, const char * argv[]) {
   Foo a;
   Foo b;
+  Foo c = a;
+  Foo d(a);
+  Foo e{b};
 
   a = b;
   a = fn();
