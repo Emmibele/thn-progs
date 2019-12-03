@@ -50,7 +50,7 @@ Sie dazu ein vollständiges Beispielprogramm an.
 
 # 6.7 C++ Operatoren
 
-Untersuchen Sie das Programm **CPP/a6_6.cpp**.
+Untersuchen Sie das Programm **CPP/a6_7.cpp**.
 
 * Das Programm verwendet in Zeile 6 einen ungewöhnlichen Operator (-->). Geben Sie an, um
   welchen Operator es sich dabei handelt und erklären Sie genau, was dieser tut.
@@ -61,7 +61,7 @@ Seit C++ gibt es den sogenannten *Spaceship-Operatpor* (<=>). Erklären Sie, woz
 
 # 6.9 Stack in C++
 
-Untersuchen Sie das Programm **CPP/a6_8.cpp**.
+Untersuchen Sie das Programm **CPP/a6_9.cpp**.
 
 * Sehen Sie sich nur den Quellcode des Programm an. Fällt Ihnen
 ein Fehler auf?
