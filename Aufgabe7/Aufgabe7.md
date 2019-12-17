@@ -32,10 +32,10 @@ C++ und Rust kennen sowohl für Promises als auch für Futures
 eigene Typen. Geben Sie an, welche dies sind und erklären Sie
 den Unterschied.
 
-Implementieren Sie jeweis ein eigenes Beispielprogramm in C++
+Implementieren Sie jeweils ein eigenes Beispielprogramm in C++
 und Rust, welches Promises und Futures verwendet. Erklären Sie,
 was Ihr Programm tut. Vergleichen Sie es mit einer Javascript
-Implementerung.
+Implementierung.
 
 # 7.4 Rekursion
 
