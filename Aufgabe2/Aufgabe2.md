@@ -17,7 +17,7 @@ Gegeben ist folgende Grammatik ("e") bezeichnet die leere Eingabe):
 
 **b)** Konstruieren Sie eine Rechtsableitung für den Satz *abab*.
 
-**c)** Zeichnen Sie die Ableitungsbäume Ihren Ableitungen.
+**c)** Zeichnen Sie die Ableitungsbäume Ihrer Ableitungen.
 
 # 2.3 Grammatik II
 
