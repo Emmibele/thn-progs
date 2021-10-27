@@ -69,8 +69,6 @@ Angewendet wird die Grammatik auf dieses Codestück:
 
 **a)** Welches Problem ergibt sich für das Parsen dieses Codefragments mit der zugehörigen Grammatik?
 
-**b)** Die Grammatik der Sprache Java hat eine interessante Lösung dafür gefunden, wie sieht diese aus?
-
 # 2.6 Scanner
 
 Gegeben sind folgende reguläre Ausdrücke ((T) markiert terminale Produktionen):
