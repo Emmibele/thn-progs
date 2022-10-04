@@ -109,20 +109,7 @@ Zusätzlich zu den regulären Ausdrücken aus Aufgabe 2.6 betrachten wir folgend
     factor  → id | number | - factor | ( expr )
 
 Schreiben Sie einen Parser in der Sprache C (oder C++), der als Eingabe eine Zeichenkette erhält und
-als Ausgabe angibt, ob die Eingabe sich nach der Grammatik ableiten lässt. Sofern die Eingabe als
-terminale Token nur "integer" und Operatoren enthält, soll das Berechnungsergebnis zusätzlich angezeigt werden.
+als Ausgabe angibt, ob die Eingabe sich nach der Grammatik ableiten lässt. 
 
-# 2.8 LLVM
-
-Untersuchen Sie das [LLVM Projekt](https://www.llvm.org).
-
-**a)** Was ist LLVM? Wie ist LLVM aufgebaut und welche Rolle spielt das Tool *Clang* dabei?
-
-**b)** Ist die VM in LLVM eine stack- oder registerbasierte Maschine?
-
-**c)** Was ist LLVM IR? Was ist LLVM Bitcode?
-
-**d)** Wie verhält sich LLVM im Vergleich zu klassischen Compiler-Architekturen?
-
-**e)** Was ist Link Time Optimization (LTO)?
+Können Sie das Projekt zu einem funktionierenden Rechner ausbauen?
 

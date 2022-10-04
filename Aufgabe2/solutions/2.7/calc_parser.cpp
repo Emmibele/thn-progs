@@ -45,14 +45,11 @@ public:
   uint64_t getInteger() {
     return currint_;
   }
-
-  char getAddOp() {
+  
+  char getOp() {
     return currop_;
   }
-
-  char getMultOp() {
-    return currop_;
-  }
+    
 
 private:
   std::string expression_;
@@ -69,12 +66,10 @@ Token Scanner::parseToken(std::string::iterator& it) {
     if (isspace(*it)) it++;
     else {
        if (*it == '+' || *it == '-') {
-        // std::cout << "add_op(" << *curr_ << ")" << std::endl;
         currop_ = *it;
         ++it;
         return ADDOP;
       } else if (*it == '*' || *it == '/') {
-        // std::cout << "mult_op(" << *it << ")" << std::endl;
         currop_ = *it;
         ++it;
         return MULTOP;
@@ -91,7 +86,6 @@ Token Scanner::parseToken(std::string::iterator& it) {
           digit.push_back(*it);
           ++it;
         }
-        // std::cout << "integer(" << digit << ")" << std::endl;
         currint_ = std::stoi(digit);
         return INTEGER;
       } else if ((*it >= 'a' && *it <= 'z') || (*it >= 'A' && *it <= 'Z')) {
@@ -102,7 +96,6 @@ Token Scanner::parseToken(std::string::iterator& it) {
           id.push_back(*it);
           ++it;
         }
-        // std::cout << "id(" << id << ")" << std::endl;
         currid_ = id;
         return ID;
       } else {
@@ -115,7 +108,6 @@ Token Scanner::parseToken(std::string::iterator& it) {
 
   return END;
 }
-
 
 class Parser {
 public:
@@ -130,17 +122,14 @@ public:
     else return false;
   }
 
-
   bool factor() {
-    msg("factor");
     Token peekToken = scanner_.peekToken();
-    std::cout << peekToken << std::endl;
     if (peekToken == ID) {
       currTok_ = scanner_.nextToken();
       return true;
     } else if (peekToken == INTEGER) {
       currTok_ = scanner_.nextToken();
-      currInt_ = scanner_.getInteger();
+      // currInt_ = scanner_.getInteger();
       return true;
     } else if (peekToken == MINUS) {
       currTok_ = scanner_.nextToken();
@@ -160,12 +149,11 @@ public:
   }
 
   bool term() {
-    msg("term");
     Token peekToken = scanner_.peekToken();
 
     if (peekToken == MULTOP) {
       currTok_ = scanner_.nextToken();
-      char op = scanner_.getMultOp();
+      char op = scanner_.getOp();
       if (term()) {
         return true;
       } else {
@@ -183,7 +171,6 @@ public:
   }
 
   bool expr() {
-    msg("expr");
     Token peekToken = scanner_.peekToken();
 
     if (peekToken == ADDOP) { // EXPR ADDOP TERM
@@ -194,7 +181,6 @@ public:
         return false;
       }
     } else { // TERM
-      // currTok_ = scanner_.nextToken();
       if (term()) {
         return true;
       } else {
@@ -209,13 +195,15 @@ public:
     scanner_.init(expression);
 
     while (currTok_ != END) {
-      if (!expr())
+      if (!expr()) {
         std::cout << "Invalid expression!" << std::endl;
-      else
-        std::cout << "All OK!"<< std::endl;
+        return;
+      }
     }
 
     currTok_ = INVALID;
+    
+    msg("All Ok!");
   }
 
 private:
@@ -239,7 +227,7 @@ int main() {
       std::cout << std::endl << "Good bye!" << std::endl;
       exit = true;
     } else {
-      // std::cout << str << std::endl;
+      msg("Parsing: " + str);
       parser.parse(str);
     }
   }
