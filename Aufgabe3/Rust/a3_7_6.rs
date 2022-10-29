@@ -1,8 +1,10 @@
 
 fn main() {
-  let y: &i32;
-  let x = 5;
-  y = &x;
-
+  let mut y = String::from("Hello");
+  // Probieren Sie alle drei Varianten aus!
+  let x = y;
+  // let x = &y;
+  // let x = &mut y;
+  
   print!("x = {}", y);
 }
