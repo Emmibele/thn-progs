@@ -6,7 +6,7 @@ Untersuchen Sie das Programm **Javascript/a4_1.js**.
 * An welchen Stellen im Programm entstehen Closures? Welche Variablen werden jeweils gefangen?
 * Skizzieren Sie, wie der Stack und der Heap des Programms in Zeile 8 aussehen müsste.
 * Übersetzen Sie das gegebene Programm nach C++.
-* Übersetzen Sie das gegebene Programm nach Haskell.
+* Übersetzen Sie das gegebene Programm nach Python.
 * Sind die Ausgaben der drei Programme gleich? Falls nein, warum nicht?
 
 # 4.2 Speicherverwaltung
@@ -33,7 +33,6 @@ Untersuchen Sie das Programm **CPP/a4_3.cpp**.
   Hinweis: Überlegen Sie sich, wie Closures vom C++ Compilern implementiert werden.
 * Geben Sie eine Implementierung des Programms in JavaScript an.
 * Geben Sie eine Implementierung des Programms in Python an.
-* Geben Sie eine Implementierung des Programms in Haskell an.
 * Beschreiben Sie die wesentlichen Unterschiede der vier Implementierungen (falls vorhanden).
 
 # 4.4 Closures in Rust
@@ -47,7 +46,7 @@ Untersuchen Sie die Programme **Rust/a4_4_1.rs** und **Rust/a4_4_2.rs**.
   die richtige Ausgabe liefert, _ohne_ Rusts Lambdaausdrücke zu verwenden?
 
 
-# 4.5 Stacklayout in C++
+# 4.5 Zusatzaufgabe: Stacklayout in C++ (für Fortgeschrittene)
 
 Implementieren Sie in C++ ein Programm, welches Ihnen das konkrete Stack Layout lokaler Variablen einer von Ihnen selbst definierten Funktion anzeigt. Überlegen Sie sich dazu, welche Sprachmittel Sie nutzen können, um das Ziel zu erreichen und wie Sie Ihre Implementierung überprüfen können (Hinweis: Zeigertypen(__*__) und Adressoperator (__&__)!).
 
