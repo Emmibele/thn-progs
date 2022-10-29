@@ -5,8 +5,6 @@ fn main() {
   let y = &mut x;
   *y += 1;
   
-  x = 3;
-  
   print!("x = {}", x);
   print!("y = {}", y);
 }

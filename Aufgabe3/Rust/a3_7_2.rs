@@ -7,7 +7,5 @@ fn main() {
     *y += 1;
   }
 
-  x = 3;
-
   println!("x = {}", x);
 }
