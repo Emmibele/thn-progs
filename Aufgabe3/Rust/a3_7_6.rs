@@ -1,6 +1,6 @@
 
 fn main() {
-  let mut y = String::from("Hello");
+  let y = String::from("Hello");
   // Probieren Sie alle drei Varianten aus!
   let x = y;
   // let x = &y;
