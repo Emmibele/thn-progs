@@ -33,7 +33,7 @@ Untersuchen Sie das Programm **CPP/a4_3.cpp**.
   Hinweis: Überlegen Sie sich, wie Closures vom C++ Compilern implementiert werden.
 * Geben Sie eine Implementierung des Programms in JavaScript an.
 * Geben Sie eine Implementierung des Programms in Python an.
-* Beschreiben Sie die wesentlichen Unterschiede der vier Implementierungen (falls vorhanden).
+* Beschreiben Sie die wesentlichen Unterschiede der Implementierungen (falls vorhanden).
 
 # 4.4 Closures in Rust
 
