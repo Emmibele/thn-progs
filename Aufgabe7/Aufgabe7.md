@@ -5,7 +5,7 @@ Untersuchen Sie das Programm **CSharp/a7_1.cs**.
 
 * Was ist *Predicate<T>*?
 * Was tut die Funktion *And*?
-* Verwenden Sie die Funktion *Add*, um in *MakeIntervalTest* die Prüfung *min <= x <= max* zu implementieren.
+* Verwenden Sie die Funktion *And*, um in *MakeIntervalTest* die Prüfung *min <= x <= max* zu implementieren.
 * An welchen Stellen im Programm werden Closures erzeugt?
 * Welche Variablen oder Parameter werden jeweils von den Closures gefangen?
 * Wie viele Closures werden im gesamten Programmablauf gebildet?
