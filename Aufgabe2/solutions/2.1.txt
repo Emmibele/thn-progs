@@ -1,0 +1,21 @@
+
+# 2.1 a)
+
+Comment -> "(*" Char* "*)"
+Comment -> "{" Char* "}"
+Char -> Bel. Zeichen E Zeichensatz 
+
+Integer -> OktInt | DecInt | HexInt
+Zero -> 0
+OktInt -> Zero OktDigit (OktDigit | Zero)* IntType?
+HexInt -> (0x | 0X) (HexDigit | Zero) (HexDigit | Zero)* IntType?
+DecInt -> DecDigit (DecDigit | Zero*) IntType?
+OktDigit -> 1 | 2 |3 | 4 | 5 | 6 | 7
+DecDigit -> OktDigit | 8 | 9
+HexDigit -> DecDigit | [a-f] | [A-F]
+IntType -> u | U | l | L | ll | LL
+
+# 2.5
+
+-> Das else kann nicht eindeutig einem if zugeordnet werden.
+Das ist bekannt als das "Dangling Else"-Problem.
