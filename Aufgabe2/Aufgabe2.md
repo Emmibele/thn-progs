@@ -52,6 +52,8 @@ Beispiel 4:
 
 **b)** Welche Eigenschaften der Sprache können Sie aus dieser Aufgabe ableiten?
 
+# 2.4 t.b.d
+
 # 2.5 Grammatik III
 
 Betrachten Sie folgenden Ausschnitt aus der Grammatik einer Programmiersprache:
