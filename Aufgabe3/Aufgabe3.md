@@ -62,7 +62,7 @@ Untersuchen Sie das Programm **Javascript/a3_6.js**. Vergleichen Sie es mit dem 
 
 # 3.7 Rust
 
-Untersuchen Sie die Programme **Rust/a3_7_1.rs** bis **Rust/a3_7_6.rs**.
+Untersuchen Sie die Programme **Rust/a3_7_1.rs** bis **Rust/a3_7_7.rs**.
 
 * Kompilieren alle Beispiele erfolgreich? Falls nein, erklären Sie jeweils, was
   das Problem ist und wie man es lösen könnte!
