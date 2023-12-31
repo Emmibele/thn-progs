@@ -62,7 +62,7 @@ Gegeben ist folgender Javascript Code:
 * Was ist die Ausgabe des Programms?
 * Erklären Sie, was passiert.
 
-# 5.7 Typen in JavaScript I
+# 5.7 Typen in JavaScript II
 
 Javascript-Objekte kennen die Methoden *toString()* und *valueOf()*.
 
