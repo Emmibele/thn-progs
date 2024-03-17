@@ -32,7 +32,7 @@ vom Benuter spezifizierten Intervalls \[a,b\] zurückliefert. Erstellen Sie eine
 in den Sprachen
 
 * Rust
-* Javascipt
+* Javascript
 * Python
 * Haskell
 
