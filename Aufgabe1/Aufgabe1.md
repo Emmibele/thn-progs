@@ -13,6 +13,10 @@ Welche Unterschiede gibt es, die in den einzelnen Sprachen vom Quellcode zum aus
 
 Geben Sie für jede Sprache an, was nun genau mit dem "ausführbaren Programm" gemeint ist.
 
+|cpp|python|rust|haskell|ecmascript|
+|-|-|-|-|-|
+|erfordert bauen mit `clang++ helloWorld.cpp -o helloWorldcpp`|ausführen mit `python3 helloWorld.py`| bauen ausführbarer binary mit `rustc helloWorld.rs`|  bauen ausführbarer binary mit `ghc helloWorld.hs`| ausführen von Datei (interpretiert) durch nodejs `node helloWorld.js`
+
 # 1.2 Quadratwurzel
 
 Um die Quadratwurzel einer Zahl zu bestimmen, verwendet man häufig das [Newton-Verfahren](https://en.wikipedia.org/wiki/Newton%27s_method).
