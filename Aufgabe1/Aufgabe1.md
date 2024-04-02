@@ -44,8 +44,8 @@ Gibt es wesentliche Unterschiede in der Durchführung dieser Aufteilung zwischen
 
 |cpp|python|rust|haskell|ecmascript|
 |-|-|-|-|-|
-|bauen mit `clang++ main.cpp implementation.cpp -o cpp`|ausführen mit `python3 helloWorld.py`| bauen ausführbarer binary mit `rustc helloWorld.rs`|  bauen ausführbarer binary mit `ghc helloWorld.hs`| ausführen von Datei (interpretiert) durch nodejs `node helloWorld.js`
-|Verwendung einer Header Datei um Signaturen zu "versprechen" und zu definieren: `#include implementation.h` in main.cpp und implementation.cpp|
+|bauen mit `clang++ main.cpp implementation.cpp -o cpp`|ausführen mit `python3 main.py`| bauen ausführbarer binary mit `rustc helloWorld.rs`|  bauen ausführbarer binary mit `ghc helloWorld.hs`| ausführen von Datei (interpretiert) durch nodejs `node helloWorld.js`
+|Verwendung einer Header Datei um Signaturen zu "versprechen" und zu definieren: `#include implementation.h` in main.cpp und implementation.cpp|import *untergeordneter* Datei mit `import implementation` und Aufruf mit implementation.Method|
 # 1.5 Zusatzaufgabe - Assembler vs. Hochsprachen
 
 Untersuchen Sie das Programm **Assembler/programm.asm**.
