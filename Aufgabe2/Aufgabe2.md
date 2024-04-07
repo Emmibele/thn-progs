@@ -3,9 +3,26 @@
 **a)** Geben Sie für die folgenden Token die zugehörigen regulären Ausdrücke an:
 
   * Kommentare in Pascal: diese werden in (* und *) oder { und } eingeschlossen und dürfen beliebige Zeichen enthalten.
+> `\(\*.*\*\)|{.*}`
   * Numerische Integerkonstanten in C: diese können oktale, dezimale oder hexadezimale Werte sein. Oktale Integerwerte beginnen mit einer 0 und dürfen nur die Ziffern 0-7 enthalten. Hexadezimale Integerwerte beginnen mit 0x oder 0X und dürfen die Ziffern 0-9 und die Buchstaben a/A-f/F enthalten. Dezimale Integerwerte dürfen nicht mit 0 beginnen. Integerwerte können am Ende optional die Zeichen U oder u ("unsigned") und/oder L oder l ("long") oder LL oder ll ("long long") enthalten.
+> `^(?!.*[89[:alpha:]])0[0-7]*|^(?!.*[g-wyzG-WYZ])0[xX](?!0)[0-9a-fA-F]|^(?!.*[a-km-tv-zA-KM-TV-Z])[^0][0-9]+[uU]?(LL|ll|L|l)?`
 
 **b)** Zeichnen Sie die finiten Automaten für die regulären Ausdrücke (als "Kreis-Pfeil-Diagramme").
+```mermaid
+stateDiagram
+start --> ( : (
+  ( --> (* : *
+  (* --> (* : .
+  (* --> (** : *
+  (** --> (**) : )
+  (**) --> [*]
+
+start --> "geschwuffen_auf" : {
+"geschwuffen_auf" --> "geschwuffen_auf" : .
+"geschwuffen_auf" --> "geschwuffen_auf_zu": }
+"geschwuffen_auf_zu" --> [*]
+
+```
 
 # 2.2 Grammatik I
 
