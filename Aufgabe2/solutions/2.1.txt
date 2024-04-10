@@ -1,9 +1,9 @@
 
-# 2.1 a)
+# 2.1
 
 Comment -> "(*" Char* "*)"
 Comment -> "{" Char* "}"
-Char -> Bel. Zeichen E Zeichensatz 
+Char -> Bel. Zeichen E Zeichensatz
 
 Integer -> OktInt | DecInt | HexInt
 Zero -> 0
@@ -15,7 +15,39 @@ DecDigit -> OktDigit | 8 | 9
 HexDigit -> DecDigit | [a-f] | [A-F]
 IntType -> u | U | l | L | ll | LL
 
+# 2.2 -> Siehe PDF.
+
+# 2.3 -> Siehe PDF
+
+# 2.4
+
+    public void parseB() {
+      switch (LookAhead) {
+      case Token.a:
+      break;
+      case Token.b:
+        matchToken(Token.b);
+        parseB();
+      break;
+      case Token.EndOfFile:
+      break;
+      default:
+      throw new Exception();
+      }
+    }
+
 # 2.5
 
--> Das else kann nicht eindeutig einem if zugeordnet werden.
-Das ist bekannt als das "Dangling Else"-Problem.
+-> Das else kann nicht eindeutig einem if zugeordnet werden. Das ist bekannt
+als das "Dangling Else"-Problem. Ja, umschreiben geht, z.B. als (nur Auszug):
+
+...
+Statment -> MatchedStatment | UnmatchedStatment
+MatchedStatment -> if (Expression) MatchedStatment else MatchedStatment | ...
+UnmatchedStatment -> if (Expression) Statement | if (Expression) MatchedStatment else UnmatchedStatment
+...
+
+-> Hier Trennung zwischen Matched & Unmatched Statement, was effektiv bewirkt,
+dass jedes 'else' mit dem nähesten vorherigen 'then' "gematched" wird.
+
+# 2.6, 2.7 -> Siehe Code

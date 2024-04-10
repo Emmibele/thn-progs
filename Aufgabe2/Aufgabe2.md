@@ -1,15 +1,13 @@
 # 2.1 Reguläre Ausdrücke
 
-**a)** Geben Sie für die folgenden Token die zugehörigen regulären Ausdrücke an:
+Geben Sie für die folgenden Token die zugehörigen regulären Ausdrücke an:
 
   * Kommentare in Pascal: diese werden in (* und *) oder { und } eingeschlossen und dürfen beliebige Zeichen enthalten.
   * Numerische Integerkonstanten in C: diese können oktale, dezimale oder hexadezimale Werte sein. Oktale Integerwerte beginnen mit einer 0 und dürfen nur die Ziffern 0-7 enthalten. Hexadezimale Integerwerte beginnen mit 0x oder 0X und dürfen die Ziffern 0-9 und die Buchstaben a/A-f/F enthalten. Dezimale Integerwerte dürfen nicht mit 0 beginnen. Integerwerte können am Ende optional die Zeichen U oder u ("unsigned") und/oder L oder l ("long") oder LL oder ll ("long long") enthalten.
 
-**b)** Zeichnen Sie die finiten Automaten für die regulären Ausdrücke (als "Kreis-Pfeil-Diagramme").
-
 # 2.2 Grammatik I
 
-Gegeben ist folgende Grammatik ("e") bezeichnet die leere Eingabe):
+Gegeben ist folgende Grammatik ("e" bezeichnet die leere Eingabe):
 
     S -> aSbS | bSaS | e
 
@@ -52,9 +50,53 @@ Beispiel 4:
 
 **b)** Welche Eigenschaften der Sprache können Sie aus dieser Aufgabe ableiten?
 
-# 2.4 t.b.d
+# 2.4 Grammatik III
 
-# 2.5 Grammatik III
+Gegeben ist folgende Grammatik ("e" bezeichnet die leere Eingabe):
+
+    S -> aSa | bB
+    B -> bB | e
+
+und folgender, einfacher Recursive-Descent-Parser dafür:
+
+    enum Token { a, b, EndOfFile }
+
+    class abbaParser {
+    //...
+    // Get lookahead
+    Token LookAhead { get => scanner.Current; }
+
+    // Check and consume lookahead
+    void matchToken(Token token) {
+      if (LookAhead == token)
+        scanner.MoveNext();
+      else
+        throw new Exception();
+    }
+
+    //S -> aSa | B
+    public void parseS() {
+      switch (LookAhead) {
+      case Token.a:
+        matchToken(Token.a);
+        parseS();
+        matchToken(Token.a);
+        break;
+      case Token.b:
+        parseB();
+        break;
+      case Token.EndOfFile:
+        break;
+      default:
+        throw new Exception();
+      }
+    }
+
+    //TODO: B -> bB | e
+
+Ergänzen Sie die Methode `public void parseB()`.
+
+# 2.5 Grammatik IV
 
 Betrachten Sie folgenden Ausschnitt aus der Grammatik einer Programmiersprache:
 
@@ -69,7 +111,7 @@ Angewendet wird die Grammatik auf dieses Codestück:
       if (y < 0) y = y-1;
       else y = 0;
 
-**a)** Welches Problem ergibt sich für das Parsen dieses Codefragments mit der zugehörigen Grammatik?
+Welches Problem ergibt sich für das Parsen dieses Codefragments mit der zugehörigen Grammatik? Kann man die Grammatik so umschreiben, dass sich das Problem umgehen lässt?
 
 # 2.6 Scanner
 
@@ -111,7 +153,7 @@ Zusätzlich zu den regulären Ausdrücken aus Aufgabe 2.6 betrachten wir folgend
     factor  → id | number | - factor | ( expr )
 
 Schreiben Sie einen Parser in der Sprache C (oder C++), der als Eingabe eine Zeichenkette erhält und
-als Ausgabe angibt, ob die Eingabe sich nach der Grammatik ableiten lässt. 
+als Ausgabe angibt, ob die Eingabe sich nach der Grammatik ableiten lässt.
 
 Können Sie das Projekt zu einem funktionierenden Rechner ausbauen?
 
