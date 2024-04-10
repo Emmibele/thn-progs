@@ -3,7 +3,39 @@
 Geben Sie für die folgenden Token die zugehörigen regulären Ausdrücke an:
 
   * Kommentare in Pascal: diese werden in (* und *) oder { und } eingeschlossen und dürfen beliebige Zeichen enthalten.
+  
+> kommentar -> rund | geschwuffen
+> 
+> rund -> **"(""*"** inhalt **"*"")"**
+> 
+> geschwuffen -> **"{"** inhalt **"}"**
+> 
+> inhalt -> symbole*
+
+
   * Numerische Integerkonstanten in C: diese können oktale, dezimale oder hexadezimale Werte sein. Oktale Integerwerte beginnen mit einer 0 und dürfen nur die Ziffern 0-7 enthalten. Hexadezimale Integerwerte beginnen mit 0x oder 0X und dürfen die Ziffern 0-9 und die Buchstaben a/A-f/F enthalten. Dezimale Integerwerte dürfen nicht mit 0 beginnen. Integerwerte können am Ende optional die Zeichen U oder u ("unsigned") und/oder L oder l ("long") oder LL oder ll ("long long") enthalten.
+
+> zahl -> hex | oct | dec
+>
+> hex -> hexBegin hexChar⁺
+> 
+> hexBegin -> **0x** | **0X**
+>
+> hexChar -> **0** | **1** | ... | **9** | **a** | ... | **f** | **A** | ... | **F**
+>
+> oct -> **0** octChar⁺
+>
+> octChar -> **0** | ... | **7**
+>
+> dec -> decNum Num* unsigned specialDec
+>
+> Num -> **0** | decNum
+>
+> decNum -> **1** | ... | **9**
+>
+> unsigned -> **u**|**U**|**𝛆**
+>
+> specialDec -> **l** | **ll** | **L** | **LL** | **𝛆**
 
 # 2.2 Grammatik I
 
@@ -13,15 +45,29 @@ Gegeben ist folgende Grammatik ("e" bezeichnet die leere Eingabe):
 
 **a)** Zeigen Sie, dass die Grammatik nicht eindeutig ist.
 
+![Ableitungsbäume](./mySolutions/2_2a.png)
+
 **b)** Konstruieren Sie eine Rechtsableitung für den Satz *abab*.
 
+> S -> aSbS
+> 
+> aSbS -> aSbaSbS
+> 
+> aSbaSbS -> aSbaSb
+> 
+> aSbaSb -> aSbab
+> 
+> aSbab -> abab
+
 **c)** Zeichnen Sie die Ableitungsbäume Ihrer Ableitungen.
+> siehe a)
 
 # 2.3 Grammatik II
 
 Lua ist eine kleine, sehr einfache Skriptsprache. Die vollständige Syntax in EBNF-Form finden Sie in der [Dokumentation](https://www.lua.org/manual/5.4/).
 
 **a)** Zeichnen Sie für folgende Codebeispiele anhand der EBNF jeweils den zugehörigen Ableitungsbaum:
+[syntaxtree](https://www.ironcreek.net/syntaxtree/)
 
 Beispiel 1:
 
@@ -30,6 +76,11 @@ Beispiel 1:
       else return n*fac(n-1)
       end
     end
+
+>[chunk [block [stat "local" "function" "fac" [funcbody "(" [parlist [namelist n]] ")" [block "if" [exp [exp [prefixexp [var n]]] [binop ==] [exp "0"]] then [block [retstat return [explist [exp "1"]]]] else [block [retstat return [exp [exp [prefixexp [var n]]][binop *][exp [prefixexp [functioncall [prefixexp [var[name fac]]] [args ( [explist [exp [exp [prefixexp [var n]]] [binop -] [exp "1"]]] )]]]]]]] end] "end"]]]]
+
+
+<img src="./mySolutions/2_3a_syntax_tree.png" alt="syntaxtree" width="1000">
 
 Beispiel 2:
 
