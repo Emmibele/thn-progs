@@ -45,7 +45,8 @@ Gegeben ist folgende Grammatik ("e" bezeichnet die leere Eingabe):
 
 **a)** Zeigen Sie, dass die Grammatik nicht eindeutig ist.
 
-![Ableitungsbäume](./mySolutions/2_2a.png)
+![](./mySolutions/2_2a1.png)
+![](./mySolutions/2_2a2.png)
 
 **b)** Konstruieren Sie eine Rechtsableitung für den Satz *abab*.
 
@@ -87,6 +88,11 @@ Beispiel 2:
     for line in io.lines()
       io.write(line)
     end
+
+>[block [stat for [namelist line] in [explist [exp [prefixexp [functioncall [prefixexp [var [prefixexp [var io]]"." "lines"]][args "("")"]]]]] do [block [stat [functioncall [prefixexp [var [prefixexp [var io]].[Name write]]][args ( [explist [exp [prefixexp [var [name line]]]]] )]]]] end]]
+
+<img src="./mySolutions/2_3b_syntax_tree.png" alt="syntaxtree" width="800">
+
 
 Beispiel 3:
 
