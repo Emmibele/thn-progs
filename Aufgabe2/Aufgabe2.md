@@ -149,7 +149,18 @@ und folgender, einfacher Recursive-Descent-Parser dafür:
       }
     }
 
-    //TODO: B -> bB | e
+    //B -> bB | e
+    public void parseB(){
+      switch(LookAhead){
+        case Token.b:
+          matchToken(Token.b);
+          parseB();
+        case Token.EndOfFile:
+          break;
+        default:
+          throw new Exception();
+      }
+    }
 
 Ergänzen Sie die Methode `public void parseB()`.
 
@@ -170,6 +181,11 @@ Angewendet wird die Grammatik auf dieses Codestück:
 
 Welches Problem ergibt sich für das Parsen dieses Codefragments mit der zugehörigen Grammatik? Kann man die Grammatik so umschreiben, dass sich das Problem umgehen lässt?
 
+*`IfStatment` auflösen ist nicht eindeutig -> brauche zu langes lookahead*
+```
+IfStatement -> if ( Expression ) Statement el
+el -> else Statement | 𝛆
+```
 # 2.6 Scanner
 
 Gegeben sind folgende reguläre Ausdrücke ((T) markiert terminale Produktionen):
