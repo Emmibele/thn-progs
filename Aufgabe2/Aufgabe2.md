@@ -115,7 +115,7 @@ Gegeben ist folgende Grammatik ("e" bezeichnet die leere Eingabe):
     B -> bB | e
 
 und folgender, einfacher Recursive-Descent-Parser dafür:
-
+```csharp
     enum Token { a, b, EndOfFile }
 
     class abbaParser {
@@ -152,6 +152,11 @@ und folgender, einfacher Recursive-Descent-Parser dafür:
     //B -> bB | e
     public void parseB(){
       switch(LookAhead){
+
+        // Muss ja auch wieder zurück zu a kommen
+        case Token.a:    
+          break;
+
         case Token.b:
           matchToken(Token.b);
           parseB();
@@ -161,7 +166,7 @@ und folgender, einfacher Recursive-Descent-Parser dafür:
           throw new Exception();
       }
     }
-
+```
 Ergänzen Sie die Methode `public void parseB()`.
 
 # 2.5 Grammatik IV
