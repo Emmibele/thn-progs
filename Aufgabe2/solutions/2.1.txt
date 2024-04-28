@@ -9,7 +9,7 @@ Integer -> OktInt | DecInt | HexInt
 Zero -> 0
 OktInt -> Zero OktDigit (OktDigit | Zero)* IntType?
 HexInt -> (0x | 0X) (HexDigit | Zero) (HexDigit | Zero)* IntType?
-DecInt -> DecDigit (DecDigit | Zero*) IntType?
+DecInt -> DecDigit (DecDigit | Zero)* IntType?
 OktDigit -> 1 | 2 |3 | 4 | 5 | 6 | 7
 DecDigit -> OktDigit | 8 | 9
 HexDigit -> DecDigit | [a-f] | [A-F]
