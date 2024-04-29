@@ -45,11 +45,11 @@ public:
   uint64_t getInteger() {
     return currint_;
   }
-  
+
   char getOp() {
     return currop_;
   }
-    
+
 
 private:
   std::string expression_;
@@ -202,7 +202,7 @@ public:
     }
 
     currTok_ = INVALID;
-    
+
     msg("All Ok!");
   }
 
@@ -214,6 +214,11 @@ private:
   uint64_t result_;
 };
 
+// Note: this parser is actually a bit
+// flawed as the branch factor -> (expr)
+// is not parsed correctly. It still
+// demonstrates the basic idea of recursive
+// descent. Fix will follow.
 int main() {
   bool exit = false;
   Parser parser;
