@@ -4,7 +4,7 @@ def f1():
   x = "Bye"
 
   def f2(x):
-    a = "Hello"
+    a = "Hello" // erzeugt neues Objekt
     x = 27
 
     def f3(a, x):

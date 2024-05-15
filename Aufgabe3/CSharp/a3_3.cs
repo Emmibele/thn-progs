@@ -6,10 +6,10 @@ namespace Scope {
 
     static void Main()  {
       int x = j;
-      int j = 20;
+      // int j = 20;
 
       Console.WriteLine(x);
-      Console.WriteLine(j);
+      // Console.WriteLine(j);
     }
   }
 }

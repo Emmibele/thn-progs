@@ -1,4 +1,6 @@
 #![allow(non_snake_case)]
+#![allow(unused_variables)]
+
 
 fn doSth(val : Vec<i32>) -> i32 {
   val[2]
