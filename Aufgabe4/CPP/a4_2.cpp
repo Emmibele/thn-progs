@@ -1,4 +1,5 @@
 #include <iostream> 
+#include <functional>
 
 class IntStack{
   struct IntStackItem{
@@ -7,12 +8,14 @@ class IntStack{
     IntStackItem* prev;
 
     ~IntStackItem(){
-      std::cout << "del item " << value << std::endl;
+      // std::cout << "del item " << value << std::endl;
     }
   };
 
   public:
   
+  typedef std::function<void (int&)> StackOperation;
+
   bool isEmpty(){
     return sp == nullptr;
   }
@@ -50,6 +53,14 @@ class IntStack{
 
   }
 
+  void traverse(StackOperation stackOp){
+    IntStackItem *currentItem = sp;
+    while(currentItem != nullptr){
+      stackOp(currentItem->value);
+      currentItem = currentItem -> prev;
+    }
+  }
+
   ~IntStack(){
     while(!isEmpty()){
       pop();
@@ -79,10 +90,20 @@ class IntStack{
 
 int main(){
   IntStack stack;
+
+  stack.push(1);
+  stack.push(2);
   stack.push(3);
   stack.push(4);
-  std::cout << stack.pop() << std::endl;
-  std::cout << stack.pop() << std::endl;
-  
+  stack.push(5);
+  stack.pop();
+  stack.push(6);
+
+  stack.traverse( [](int& v) { v *= 2; } );
+
+  while(!stack.isEmpty()){
+    std::cout << "Popping value from the stack: " << stack.pop() << std::endl;
+  }
+
   return 0;
 }
