@@ -3,12 +3,19 @@
 Untersuchen Sie das Programm **CPP/a5_1.cpp**.
 
 * Erklären Sie, was das Programm tun soll.
+>Erzeugen eine closure, die einen Int Wrapper fängt und als Ausgabe den Inhalt des wrappers mit einer zahl addiert ausgibt
 * Welchen Typ hat x?
+> int
 * Welchen Typ hat f?
+> "anonyme funktion"(y) { return i.get_integer() + y; };
 * Was erwarten Sie als Ausgabe des Programms?
+> 4
 * Kompiliert das Programm? Falls ja, führen Sie es aus.
+> je
 * Erklären Sie genau, was bei der Ausführung passiert.
-
+> Die Lambda Funktion fängt IntegerCls "by Value", wodurch eine Kopie von dem Objekt angelegt wird, wobei beide allerdings auf die selbe Adresse des referenzwertes bzgl. i_ schauen
+> Bei Verlassen der ursprg. Umgebung von getAdder wird das orig. IntegerCls und das darin enthaltene i_ gelöscht.
+> Die gefangene Kopie zeigt auf den nun freigegeben Bereich im Speicher und greift auch auf diesen zu wenn die Fn ausgeführt wird
 # 5.2 C++
 
 Untersuchen Sie das Programm **CPP/a5_2.cpp**.
