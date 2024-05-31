@@ -4,7 +4,6 @@
 int doStuff() {
   int x = 42;
   int arr[9];
-
   for (int i = -5; i < 6; ++i) {
     arr[i+4] = i;
   }

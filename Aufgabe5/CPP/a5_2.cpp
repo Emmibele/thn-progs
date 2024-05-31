@@ -11,10 +11,15 @@ int bar() {
   return a;
 }
 
+void baz(){
+  int a = 112;
+}
+
 int main() {
 
   int& x = foo();
   int y = bar();
+  baz();
 
   std::cout << x << std::endl;
 
