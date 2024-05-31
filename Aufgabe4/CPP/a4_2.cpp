@@ -76,7 +76,7 @@ class IntStack{
     // only using >IntStackItem* item_ptr< creates object on stack -> when out of scope -> object is automatically removed
     IntStackItem* item_ptr = new IntStackItem;
 
-    // TODO what does this syntax do?
+    // equivalent ausdrücke
     // (*item_ptr).value = value;
     item_ptr -> value = value;
     item_ptr -> next = nullptr;
