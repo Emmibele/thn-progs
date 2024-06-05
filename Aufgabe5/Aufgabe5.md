@@ -7,12 +7,14 @@ Untersuchen Sie das Programm **CPP/a5_1.cpp**.
 * Welchen Typ hat x?
 > int
 * Welchen Typ hat f?
-> "anonyme funktion"(y) { return i.get_integer() + y; };
+> std::function<int(int)>
 * Was erwarten Sie als Ausgabe des Programms?
 > 4
 * Kompiliert das Programm? Falls ja, führen Sie es aus.
 > je
 * Erklären Sie genau, was bei der Ausführung passiert.
+> Dangling Reference:
+>
 > Die Lambda Funktion fängt IntegerCls "by Value", wodurch eine Kopie von dem Objekt angelegt wird, wobei beide allerdings auf die selbe Adresse des referenzwertes bzgl. i_ schauen
 > 
 > Bei Verlassen der ursprg. Umgebung von getAdder wird das orig. IntegerCls und das darin enthaltene i_ gelöscht.
@@ -41,6 +43,7 @@ Untersuchen Sie das Programm **CPP/a5_3.cpp**.
 
 * Erklären Sie den Unterschied zwischen einem L-Value und einem R-Value.
 > **lvalue**: object with identifiable location (address) in memory
+> - hat speicherplatz, kann links von zuweisungen stehen, kann beschrieben werden
 >
 > **rvalue**: object with no identifiable location in memory. (cant have a value assigned)
 >
@@ -53,17 +56,19 @@ Foo a;
 Foo b;
   foo ctor          // default constructor
 Foo c = a;
-  foo copy ctor     
+  foo copy ctor     // zuweisung zu nichtinitialisiertem: copyconstructor
 Foo d(a);
-  foo copy ctor     
+  foo copy ctor     // copyconstructor
+Foo e{b};           
+  foo copy ctor     // copyconstructor || generische Initialisierungssyntax -> bessere Syntax
 
-Foo e{b};
-  foo copy ctor     
 a = b;
   foo copy =        // lvalue wird assigned
 a = fn();
-  foo ctor          // default constructor
-  foo rvalue =      // von methode zurückgegebener wert ist rvalue. rvalue wird zugewiesen
+  foo ctor          // default constructor (Foo())
+  foo rvalue =      // von Methode zurückgegebener wert ist rvalue. rvalue wird zugewiesen
+                  // return value Optimierung: Zeiger auf Objekt ist Rückgabewert, wird sonst nicht mehr verwendet. Durch Optimierung wird speicherplatz wiederverwendet
+
 b = fn2(Foo());
   foo ctor          // default constructor für Objekt, das als Param übergeben wird
   foo rvalue ctor   // parameter ist nicht mutable und hat keine wirkliche Adresse. Auf basis des nicht immutable parameters wird der copy constructor für rvalues (werte ohne Adresse aufgerufen)
@@ -82,6 +87,7 @@ Untersuchen Sie das Programm **CPP/a5_4.cpp**.
 * Offensichtich gibt es mit dem Programm ein Problem. Geben Sie eine Lösung dafür an.
 > `Foo x;` oder
 > `Foo x = new Foo();`
+> `Foo x{};`
 # 5.5 Stack in C++
 
 Untersuchen Sie das Programm **CPP/a5_5.cpp**.
