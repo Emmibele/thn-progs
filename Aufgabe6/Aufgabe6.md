@@ -9,6 +9,13 @@ Untersuchen Sie das Programm **CSharp/a6_1.cs**.
 * Welchen Typ hat die Variable s in Zeile 25?
 * Erklären Sie, was in Zeile 30 passiert?
 
+>kompiliert nicht das in ll 25,26 -> s von typ Objekt, Objekt hat kein draw
+>
+>comment out 25,26
+>dann 29,30 -> kompiliert! (gibt später laufzeit Fehler, da checked conversion: in RTTI steht nicht überall shape! und keine Beziehung zw. den Typen (keine Vererbung))
+>
+>könnte dynamische Bindung mit dynamic statt var machen
+
 # 6.2 Strukturen und Arrays I
 
 Gegeben ist folgende Deklaration einer Struktur in C++:
