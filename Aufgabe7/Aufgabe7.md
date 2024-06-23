@@ -31,8 +31,7 @@ Untersuchen Sie das Programm **Javascript/a7_3.js**.
 * Wie viele Closures werden im Programmablauf insgesamt erzeugt?
 * Welchen Wert liefert *Num(4)* zurück?
 * Wie viele Additionen werden insgesamt ausgeführt?
-* Formulieren Sie *Num* und *Plus* als C# Klassenmethoden. Den Rest der Klasse können Sie weglassen.
-* Formulieren Sie *Num* und *Plus* als lokale Variablen in C#, denen eine anonyme Funktion zugewiesen wird.
+* Formulieren Sie *Num* und *Plus* als C++ Funktionen mit Lambdaausdrücken.
 
 
 
